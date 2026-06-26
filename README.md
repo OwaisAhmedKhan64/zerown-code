@@ -9,7 +9,7 @@ This repository contains the code files and releases for this game.
 - Download the ZIP file.
 - Extract the ZIP file.
 - Open ZEROWN.exe which is inside the folders.
-- If it is not found then it may be targeted by your antivirus. Recover it and open the execuatable file. I ensure that this software will not harm your computer.
+- If it is not found then it may be targeted by your antivirus. Recover it and open the executable file. I ensure that this software will not harm your computer.
 - Enjoy!
 
 ### Objective
